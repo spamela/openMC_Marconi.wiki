@@ -16,3 +16,14 @@ Install local user git modules
 
 Install openMC
  ./build_openMC.sh openmc
+ cd openmc
+ python3 setup.py install --user
+ cd -
+
+Install openMC workshop from J.Shimwell
+ ./build_openMC.sh openmc_work
+
+Run the code
+ cd openmc_workshop/tasks/task_4
+ python3 ./example_neutron_flux.py
+
